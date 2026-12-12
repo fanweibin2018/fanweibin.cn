@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-12T05:37:07+08:00",
+  "updatedAt": "2026-12-13T05:43:18+08:00",
   "items": [
+    {
+      "id": "policy-20261211-us-nspm-19-cybersecurity",
+      "title": "美国要求联邦机构清查互联网暴露系统，并调整网络事件报告",
+      "summary": "白宫 NSPM-19 要求联邦文职机构在 30 天内建立互联网暴露 IT 和 OT 系统的动态清单、90 天内完成逐项风险评估，并在 12 个月内移除或替换老旧及停止维护的系统；相关机构还须在 60 天内制定主动披露并整改网络缺陷时的有条件民事罚款减免政策。文件设定的是联邦执行任务与后续政策期限，并非已经对所有私营机构生效的新义务。",
+      "publishedAt": "2026-12-11",
+      "source": "美国白宫",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "subCategory": "数据安全"
+    },
     {
       "id": "policy-20261211-us-h1b-prevailing-wage-final-rule",
       "title": "美国上调 H-1B 等签证现行工资分位，2027 年 2 月生效",

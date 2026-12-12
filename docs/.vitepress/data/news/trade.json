@@ -3,8 +3,35 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-12T05:37:07+08:00",
+  "updatedAt": "2026-12-13T05:43:18+08:00",
   "items": [
+    {
+      "id": "trade-20261211-us-quantum-semiconductor-export-controls",
+      "title": "美国将对四类量子与半导体技术实施全球出口许可要求",
+      "summary": "美国商务部工业与安全局的临时最终规则新增 4 个 ECCN、调整 4 个现有 ECCN，对大型氦制冷系统、低温 ECAD 软件、超稳谐振腔，以及背面供电软件与技术设置全球许可要求，仅保留有限例外；文件已于 12 月 11 日进入公共检视，计划 12 月 15 日刊登并生效。是否需要许可证仍须按具体 ECCN、目的地与例外判断，不能理解为所有相关产品全面禁运。",
+      "publishedAt": "2026-12-11",
+      "source": "美国商务部工业与安全局（BIS）",
+      "url": "https://public-inspection.federalregister.gov/2026-25447.pdf",
+      "subCategory": "出口管制"
+    },
+    {
+      "id": "trade-20261211-china-pingtan-import-export-tax-policy",
+      "title": "平潭主岛 2027 年起实施“一线放开、二线管住”进出口税收政策",
+      "summary": "财政部、海关总署和税务总局明确，自 2027 年 1 月 1 日起，符合条件的平潭主岛主体经“一线”进口部分基建物资及清单外货物可免征进口关税和进口环节增值税、消费税，其他适用货物可保税；经“二线”进入内地按规定补税，内地销往主岛的生产相关货物可按规定办理增值税、消费税退税。2013 年相关旧政策同时废止。",
+      "publishedAt": "2026-12-11",
+      "source": "财政部、海关总署、税务总局",
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202612/t20261211_4006372.htm",
+      "subCategory": "关税政策"
+    },
+    {
+      "id": "trade-20261211-us-mexico-section-301-determination",
+      "title": "美国将墨西哥制造业政策认定为可依据 Section 301 采取行动",
+      "summary": "美国贸易代表办公室认定，墨西哥与制造业结构性过剩产能及生产有关的政策和做法“不合理”并限制美国商业，因此可依据《贸易法》Section 301(b) 采取行动。USTR 表示具体应对措施将在后续程序提出，本次认定并未同时宣布新关税，企业仍需等待后续措施及适用范围。",
+      "publishedAt": "2026-12-11",
+      "source": "美国贸易代表办公室（USTR）",
+      "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+      "subCategory": "贸易政策"
+    },
     {
       "id": "trade-20261211-singapore-atiga-e-form-d",
       "title": "新加坡 2027 年起停发纸质 Form D，东盟优惠关税申报转为电子",

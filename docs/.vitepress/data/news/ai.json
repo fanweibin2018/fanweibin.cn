@@ -3,8 +3,17 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-12T05:37:07+08:00",
+  "updatedAt": "2026-12-13T05:43:18+08:00",
   "items": [
+    {
+      "id": "ai-20261211-kakao-kanana-2-o-1-3b",
+      "title": "Kakao 开放 15.3 亿参数 Kanana-2-o，单模型处理文本、图像和音频",
+      "summary": "Kakao 公布 Kanana-2-o-1.3b 权重：模型约 15.3 亿参数，面向韩语和英语，可在一次请求中接收文本、图片与音频并输出文本，支持流式语音转写与韩英互译、最多 7 人和 20 分钟的多说话人转写，以及文本或语音触发工具调用；同仓库还提供 W4A16 量化版和 DFlash2 draft 权重。性能结论仍以官方模型卡和团队自测为准。",
+      "publishedAt": "2026-12-11",
+      "source": "Kakao",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b",
+      "subCategory": "开源模型"
+    },
     {
       "id": "ai-20261211-openai-gpt-6-3-astra",
       "title": "OpenAI 发布 GPT-6.3 Astra：原生理解音视频，加入持久模式",

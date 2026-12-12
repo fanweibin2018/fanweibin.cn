@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-12T05:37:07+08:00",
+  "updatedAt": "2026-12-13T05:43:18+08:00",
   "items": [
+    {
+      "id": "industry-20261212-reuters-megaspeed-affiliate-network",
+      "title": "路透调查：Megaspeed 前高管离任后仍指挥关联业务",
+      "summary": "据路透社查阅公司记录、内部消息并采访两名知情人士，Alice Huang 在 2025 年 8 月离开 Megaspeed 职位后，仍通过一家上海关联企业参与其业务，直至 2026 年 5 月的控制权争夺；报道还识别出至少 45 家与她及亲属有关的中国投资公司和数据中心运营商，多家采用代持或壳结构。Huang 及其亲属未被起诉，路透社也未能确认她目前对相关企业仍有何控制。",
+      "publishedAt": "2026-12-12",
+      "source": "路透社",
+      "url": "https://www.reuters.com/world/china/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-months-after-her-official-2026-12-12/",
+      "subCategory": "供应链"
+    },
+    {
+      "id": "industry-20261211-uk-novo-clinical-trials-partnership",
+      "title": "英国与 Novo 签署逾 2 亿英镑五年临床试验合作",
+      "summary": "英国政府称，Novo 将率先试点 NIHR 代谢疾病临床试验路径，目标把监管申报到首位患者入组压缩至 100 天，并争取到本十年末让英国参与者占 Novo 全球临床试验受试者约 10%，目前约为 3.5%；Novo 另将投入最多 2000 万英镑支持 NHS 心脏病照护。100 天和参与者占比均为目标，不是已经实现的结果。",
+      "publishedAt": "2026-12-11",
+      "source": "英国政府",
+      "url": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
+      "subCategory": "医疗健康"
+    },
     {
       "id": "industry-20261210-ercot-data-center-demand-report",
       "title": "德州数据中心申请接入 177.4 GW，三分之二项目尚无终端客户",

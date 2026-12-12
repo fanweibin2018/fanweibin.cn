@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-12T05:37:07+08:00",
+  "updatedAt": "2026-12-13T05:43:18+08:00",
   "items": [
+    {
+      "id": "finance-20261211-sec-securities-loans-short-positions",
+      "title": "美国 SEC 拟重写证券借贷与空头持仓报告规则",
+      "summary": "SEC 提议把证券借贷报告主体收窄为注册全国证券协会会员经纪商，范围限于已结算的股票借贷，并只公开聚合数据；另一项提案拟撤销 Form SHO，改由经纪商每月两次向注册全国证券协会报告机构管理人账户的股票总空头，再按证券聚合发布。两项均仍处征求意见阶段，意见期为《联邦公报》刊登后 60 天。",
+      "publishedAt": "2026-12-11",
+      "source": "美国证券交易委员会（SEC）",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261210-us-bank-capital-final-rule",
       "title": "美国三家监管机构敲定银行资本新规，2028 年起生效",

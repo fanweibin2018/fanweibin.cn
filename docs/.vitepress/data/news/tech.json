@@ -3,8 +3,35 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-12T05:37:07+08:00",
+  "updatedAt": "2026-12-13T05:43:18+08:00",
   "items": [
+    {
+      "id": "tech-20261211-posthog-security-incident",
+      "title": "PostHog 披露攻击事件：329 个第三方 AI 服务密钥被取走",
+      "summary": "PostHog 称，攻击者在 12 月 6—8 日串联 MCP 服务漏洞、已弃用端点的 SQL 注入和权限校验缺陷，取得 329 个以明文进入 LLM traces、聊天或 SQL 查询的第三方 AI 服务密钥，并查看了 321 名客户的姓名和邮箱；受影响组织少于 0.5%。公司称未发现分析事件、会话录像等产品数据被下载，已关闭已知入口并通知相关用户。",
+      "publishedAt": "2026-12-11",
+      "source": "PostHog",
+      "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "subCategory": "隐私安全"
+    },
+    {
+      "id": "tech-20261211-postgresql-minor-release-schedule",
+      "title": "PostgreSQL 2027 年起改为每两个月发布一次 minor 更新",
+      "summary": "PostgreSQL 项目宣布从 2027 年 2 月起，在每个偶数月的第二个星期四发布 minor update，每年六次，必要时仍可追加发布。项目称过去六个月修复的安全漏洞数量超过此前十年总和，因此希望缩短修复完成到用户可获得版本的间隔；生产团队需要相应调整升级与回归节奏。",
+      "publishedAt": "2026-12-11",
+      "source": "PostgreSQL 项目",
+      "url": "https://www.postgresql.org/about/news/changes-to-the-postgresql-minor-release-schedule-3482/",
+      "subCategory": "开源生态"
+    },
+    {
+      "id": "tech-20261210-samba-4-25-3-security",
+      "title": "Samba 4.25.3 修复域接管漏洞，并移除 AES-128-GMAC 签名",
+      "summary": "Samba 4.25.3 修复多项安全问题，其中低权限 LDAP 认证用户可修改内部 LDB 特殊 DN 并接管 AD 域，SMB 会话重认证还可能沿用原会话密钥冒用其他用户。因 AES-128-GMAC 在 SMB3 会话绑定中会重用 nonce 且无法在现有协议内修复，新版本从客户端和服务端移除该签名算法。",
+      "publishedAt": "2026-12-10",
+      "source": "Samba 项目",
+      "url": "https://www.samba.org/samba/history/samba-4.25.3.html",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261210-orjson-unpatched-vulnerabilities",
       "title": "orjson 曝未修复关键漏洞：不可信数据可触发代码执行或权限篡改",

@@ -3,13 +3,13 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-14T06:08:00+08:00",
+  "updatedAt": "2026-12-14T06:14:00+08:00",
   "items": [
     {
       "id": "tech-20261211-vite-dev-server-rce-exploited",
       "title": "Vite 开发服务器远程代码执行漏洞已遭在野利用",
       "summary": "Palo Alto Networks Unit 42 称已观察到针对公网 Vite 开发服务器的 CVE-2026-140097 在野利用。Vite 公告显示，只有通过 --host 或 server.host 暴露到网络的开发服务器受影响，未认证请求可读取允许列表外文件并在 Node.js 进程执行代码。相关团队应升级至 Vite 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7 或 vite-plus 1.5.1，并排查已暴露实例。",
-      "publishedAt": "2026-12-11",
+      "publishedAt": "2026-12-10",
       "source": "Palo Alto Networks Unit 42 / Vite",
       "url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "subCategory": "安全漏洞"

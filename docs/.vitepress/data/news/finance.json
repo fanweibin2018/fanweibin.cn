@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-14T05:48:55+08:00",
+  "updatedAt": "2026-12-14T06:08:00+08:00",
   "items": [
+    {
+      "id": "finance-20261214-fdic-payment-stablecoin-final-rule",
+      "title": "美国 FDIC 敲定银行子公司稳定币规则，2027 年 1 月 18 日生效",
+      "summary": "美国 FDIC 发布实施《GENIUS Act》的合并终稿，自 2027 年 1 月 18 日生效。受 FDIC 监管的存款机构须先获批，才能通过子公司发行支付型稳定币；获批发行主体须遵守储备、赎回、资本、风险管理、信息披露、报告及托管要求。终稿同时调整相关银行资本，并明确稳定币储备存款与代币化存款在存款保险规则中的处理。",
+      "publishedAt": "2026-12-14",
+      "source": "美国联邦存款保险公司（FDIC）",
+      "url": "https://public-inspection.federalregister.gov/2026-25361.pdf",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261211-china-property-company-bond-rules",
       "title": "沪深北交易所实施房地产公司债新规，明确资金用途与偿还约束",

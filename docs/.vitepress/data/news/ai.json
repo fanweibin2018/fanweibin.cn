@@ -3,8 +3,35 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-13T05:43:18+08:00",
+  "updatedAt": "2026-12-14T05:48:55+08:00",
   "items": [
+    {
+      "id": "ai-20261212-openai-erh-lean-independent-checks",
+      "title": "OpenAI 扩展黎曼假设 Lean 工件通过两组独立机器检查",
+      "summary": "OpenAI 12 月 12 日把扩展黎曼假设稿件及 Lean 工件加入其数学仓库，MIT 的 Andrew Sutherland 与滑铁卢大学的 Michael Rubinstein 随后分别重建并检查相关代码，均报告所运行的构建、内核重放和独立检查全部通过。这证明工件满足其形式化挑战陈述，但形式化陈述是否完整对应论文自然语言、论证是否获得数学界接受，仍需人工审阅，不能表述为猜想已被公认解决。",
+      "publishedAt": "2026-12-12",
+      "source": "Andrew Sutherland（MIT）",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "subCategory": "AI 科研"
+    },
+    {
+      "id": "ai-20261212-google-multi-agent-coding-guardrails",
+      "title": "Google 实验：同一检查清单下的 Agent 复核仍可能漏过攻击",
+      "summary": "Google Cloud 汇总超过 1300 次受控运行：首轮 48 次编码试验中，37 次通过 Agent 自写测试的任务有 27 次未通过隐藏答案；在安全模拟中，采用相同清单的第二个 Agent 对第一个 Agent 的批准提出质疑不足 5%，未拦住任何已漏过的攻击。团队发现隐藏答案、变异测试和异构模型复核更有效；结果来自 Python 仓库与模拟环境，尚不能直接外推到生产系统。",
+      "publishedAt": "2026-12-12",
+      "source": "Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
+      "subCategory": "Agent 工程"
+    },
+    {
+      "id": "ai-20261212-aleph-alpha-bienenelfe-mini",
+      "title": "Aleph Alpha 开放 Bienenelfe-Mini 各训练阶段权重",
+      "summary": "Aleph Alpha 以 Apache 2.0 开放英德双语 MoE 模型 Bienenelfe-Mini：总参数 119 亿、每个 token 激活 6.5 亿，并提供预训练、SFT、强化学习、同策略蒸馏及中间检查点，便于研究训练阶段差异。模型卡称 FP8 权重约需 12.2 GB 显存且要求原生 FP8 GPU，并明确仅面向研究、不适合生产；性能比较仍来自团队自测。",
+      "publishedAt": "2026-12-12",
+      "source": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/",
+      "subCategory": "开源模型"
+    },
     {
       "id": "ai-20261211-kakao-kanana-2-o-1-3b",
       "title": "Kakao 开放 15.3 亿参数 Kanana-2-o，单模型处理文本、图像和音频",

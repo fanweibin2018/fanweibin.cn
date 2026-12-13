@@ -3,8 +3,35 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-13T05:43:18+08:00",
+  "updatedAt": "2026-12-14T05:48:55+08:00",
   "items": [
+    {
+      "id": "trade-20261212-canada-india-cepa-negotiations-concluded",
+      "title": "加拿大与印度完成 CEPA 谈判，协定尚未签署生效",
+      "summary": "加拿大与印度经七轮谈判，于 12 月 12 日宣布完成全面经济伙伴关系协定谈判，范围覆盖货物、服务、数字贸易、投资和人员临时流动等领域。双方将争取在 2027 年签署，协定文本和谈判成果摘要也要到签署时才发布；现阶段企业不能按拟议优惠税率申报。",
+      "publishedAt": "2026-12-12",
+      "source": "加拿大政府",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng",
+      "subCategory": "贸易政策"
+    },
+    {
+      "id": "trade-20261211-mainland-macao-cross-border-payments-connect",
+      "title": "内地—澳门“跨境支付通”确定 12 月 14 日上线",
+      "summary": "中国人民银行与澳门金融管理局宣布，连接内地网上支付跨行清算系统和澳门快速支付系统的“跨境支付通”于 12 月 14 日上线，为两地居民提供实时跨境汇款。首阶段支持经常项下人民币和澳门元，可覆盖留学、医疗缴费等场景，首批内地 10 家、澳门 12 家机构参与；个人限额、费用和各机构具体开通安排仍需另行确认。",
+      "publishedAt": "2026-12-11",
+      "source": "中国人民银行、澳门金融管理局",
+      "url": "https://www.gov.mo/zh-hans/news/957139/",
+      "subCategory": "跨境支付"
+    },
+    {
+      "id": "trade-20261211-us-foreign-importer-rule-enforcement-transition",
+      "title": "美国外国进口商新规设四个月警告期，并暂时放宽报关行资格",
+      "summary": "美国海关与边境保护局更新 2027 年 1 月 5 日生效的外国进口商记录规则：外国 IOR 暂可委托获得 CTPAT certified 或 validated 状态的持牌报关行；ACE 从 1 月 5 日起仍要求申报美国或外国 IOR 身份，但相关资格校验先仅警告、不拒单，警告期持续至 2027 年 5 月 5 日。符合临时安排的报关行提交 CTPAT 申请的截止日尚未公布，进口商仍需在过渡期内完成合规准备。",
+      "publishedAt": "2026-12-11",
+      "source": "美国海关与边境保护局（CBP）",
+      "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261211-us-quantum-semiconductor-export-controls",
       "title": "美国将对四类量子与半导体技术实施全球出口许可要求",
@@ -39,6 +66,15 @@
       "publishedAt": "2026-12-11",
       "source": "新加坡海关",
       "url": "https://isomer-user-content.by.gov.sg/174/883a2252-4807-40e7-b8f8-c4f3a0b68129/Circular%2016_2026_Cessation%20of%20Form%20D%20printing.pdf",
+      "subCategory": "贸易便利化"
+    },
+    {
+      "id": "trade-20261210-brazil-di-dsi-duimp-transition",
+      "title": "巴西 12 月 11 日起关闭 DI 和电子 DSI 新申报，进口转向 Duimp",
+      "summary": "巴西 Siscomex 宣布，12 月 11 日起不再接受新的 DI 和电子 DSI，电子进口流程转入 Portal Único 的 LPCO 与 Duimp；已获批但尚未关联 DI 的旧 LI 也须保存凭证，并按适用情形改走新流程。旧版“Visão Integrada”查询同时下线，纸质 DSI 例外仍保留，相关进口商和报关服务商需调整申报系统与单证流程。",
+      "publishedAt": "2026-12-10",
+      "source": "巴西 Siscomex",
+      "url": "https://www.gov.br/siscomex/pt-br/noticias/noticias-siscomex-importacao/Comunicados/importacao-no-2026-113/",
       "subCategory": "贸易便利化"
     },
     {

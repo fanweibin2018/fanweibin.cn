@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-13T05:43:18+08:00",
+  "updatedAt": "2026-12-14T05:48:55+08:00",
   "items": [
+    {
+      "id": "tech-20261211-cloudflare-p256-certificate-migration",
+      "title": "Cloudflare 将托管证书链迁至 P-384，自管证书须在 2027 年 2 月 23 日前处理",
+      "summary": "Cloudflare 计划在 2027 年 1 月 15 日前，把其管理且证书链含 P-256 CA 密钥的访客侧证书全部重签至 P-384 链；上传自有证书的客户须在 2 月 23 日前自行替换含 P-256 CA 的证书链，以免后续被 Windows 和主流浏览器拒绝。P-384 只是公共后量子证书可用前的过渡方案，并非后量子算法。",
+      "publishedAt": "2026-12-11",
+      "source": "Cloudflare",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "subCategory": "网络安全"
+    },
     {
       "id": "tech-20261211-posthog-security-incident",
       "title": "PostHog 披露攻击事件：329 个第三方 AI 服务密钥被取走",

@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-13T05:43:18+08:00",
+  "updatedAt": "2026-12-14T05:48:55+08:00",
   "items": [
+    {
+      "id": "finance-20261211-china-property-company-bond-rules",
+      "title": "沪深北交易所实施房地产公司债新规，明确资金用途与偿还约束",
+      "summary": "沪深北交易所 12 月 11 日同步实施房地产公司债规则：住宅开发企业可用公司债偿还存量债务，新增募集资金可用于住宅项目建设、收购、相关有息债务及不超过募集额 20% 的相关流动资金。期限超过 3 年的新增债券须设置分期偿还，到期时未偿本金不超过 50%；募集资金不得用于缴纳土地出让金。",
+      "publishedAt": "2026-12-11",
+      "source": "沪深北交易所",
+      "url": "https://www.sse.com.cn/lawandrules/sselawsrules2025/bond/review/c/c_20261211_10840546.shtml",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261211-sec-securities-loans-short-positions",
       "title": "美国 SEC 拟重写证券借贷与空头持仓报告规则",

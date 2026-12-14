@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-14T06:14:00+08:00",
+  "updatedAt": "2026-12-15T05:38:00+08:00",
   "items": [
+    {
+      "id": "tech-20261214-modal-windows-sandboxes-beta",
+      "title": "Modal 开放 Windows Sandboxes 公测，Agent 可沿用现有 API 操作 Windows",
+      "summary": "Modal 12 月 14 日将 Windows Sandboxes 开放公开测试：服务提供带许可的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox API，预置 1920×1080 无头桌面并支持截图、键鼠自动化和快照。内存暂不支持突发扩容，Windows CPU 计价为常规 Sandbox 的 1.5 倍；适合评估 Windows GUI Agent 与 .NET、Win32 测试，但并发和冷启动表现目前仍是厂商陈述。",
+      "publishedAt": "2026-12-14",
+      "source": "Modal",
+      "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+      "subCategory": "开发者平台"
+    },
+    {
+      "id": "tech-20261214-github-package-firewall-pypi",
+      "title": "GitHub Package Firewall 支持 PyPI，可在安装前拦截不合规依赖",
+      "summary": "GitHub 12 月 14 日把 Package Firewall 从 npm 扩展至 PyPI：企业可让 Python 包管理器经专用端点下载依赖，并按恶意软件公告、漏洞严重度、包龄和证明降级规则自动拦截。该功能面向 GitHub Enterprise Cloud 公开预览，预览期免费；只有实际把开发机、CI 和 Agent 的包索引指向防火墙，策略才会生效。",
+      "publishedAt": "2026-12-14",
+      "source": "GitHub",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+      "subCategory": "供应链安全"
+    },
     {
       "id": "tech-20261211-vite-dev-server-rce-exploited",
       "title": "Vite 开发服务器远程代码执行漏洞已遭在野利用",

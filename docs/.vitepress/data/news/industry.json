@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-14T06:08:00+08:00",
+  "updatedAt": "2026-12-15T05:38:00+08:00",
   "items": [
+    {
+      "id": "industry-20261214-oracle-q2-fy27-ai-cloud-growth-cash-flow",
+      "title": "Oracle 季度收入增长 38%，AI 云需求与融资压力并存",
+      "summary": "据路透社，Oracle 截至 11 月 30 日的季度收入同比增长 38% 至 221 亿美元，并预计下一季度收入增长 36%—40%；公司称得州 Abilene AI 数据中心提前交付的容量推动了本季增长。Oracle 同时预计 2027、2028 财年为资本开支高峰，要到 2028 财年下半年才恢复正自由现金流，显示 AI 基础设施扩张仍伴随明显融资压力。",
+      "publishedAt": "2026-12-14",
+      "source": "路透社",
+      "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
+      "subCategory": "AI 基础设施"
+    },
+    {
+      "id": "industry-20261213-faraday-future-auto-business-sale",
+      "title": "Faraday Future 启动汽车业务全球竞售，计划退出整车制造",
+      "summary": "Faraday Future 12 月 13 日宣布，董事会已批准出售汽车业务及相关资产并退出整车制造，公司已聘请一家美国投行向全球征集买家。当前仍是竞标与处置流程，尚无买家、交易价格或完成日期；其后续业务重点转向机器人等 Physical AI 也是公司计划，而非已完成转型。",
+      "publishedAt": "2026-12-13",
+      "source": "Faraday Future（SEC 8-K）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1805521/000121390026129082/ea031536501ex99-1.htm",
+      "subCategory": "汽车产业"
+    },
     {
       "id": "industry-20261212-reuters-megaspeed-affiliate-network",
       "title": "路透调查：Megaspeed 前高管离任后仍指挥关联业务",

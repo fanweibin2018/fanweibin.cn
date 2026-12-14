@@ -3,8 +3,17 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-14T05:48:55+08:00",
+  "updatedAt": "2026-12-15T05:38:00+08:00",
   "items": [
+    {
+      "id": "trade-20261214-us-china-truck-bed-covers-cvd-order",
+      "title": "美国对中国货厢盖实施反补贴税令，其他企业税率为 43.43%",
+      "summary": "美国商务部 12 月 14 日发布针对中国货厢盖的反补贴税令，列名企业税率为 11.60%—142.11%，未单列企业适用 43.43%；覆盖折叠、卷帘、一体式和伸缩式等货厢盖及相关安装套件，HTSUS 参考税号为 8708.29.5160。对美出口商和进口商需按书面范围核对产品，不能只凭税号判断是否受令约束。",
+      "publishedAt": "2026-12-14",
+      "source": "美国商务部国际贸易管理局",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25276/truck-bed-covers-from-the-peoples-republic-of-china-countervailing-duty-order",
+      "subCategory": "关税法规"
+    },
     {
       "id": "trade-20261212-canada-india-cepa-negotiations-concluded",
       "title": "加拿大与印度完成 CEPA 谈判，协定尚未签署生效",

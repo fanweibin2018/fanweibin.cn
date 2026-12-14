@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-14T06:08:00+08:00",
+  "updatedAt": "2026-12-15T05:38:00+08:00",
   "items": [
+    {
+      "id": "finance-20261214-japan-boj-tankan-december",
+      "title": "日本央行短观：大企业景气改善，但下一季预期回落",
+      "summary": "日本央行 12 月短观覆盖 9,067 家企业，回应率为 99.4%；大型制造业景气判断 DI 从 24 升至 27，大型非制造业从 35 升至 36，但下一季预测分别回落至 23 和 31。调查显示当前景气与预期出现分化，不宜单独据此推断日本央行下一步利率决定。",
+      "publishedAt": "2026-12-14",
+      "source": "日本银行",
+      "url": "https://www.boj.or.jp/en/statistics/tk/gaiyo/2026/tka2612.pdf",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261214-fdic-payment-stablecoin-final-rule",
       "title": "美国 FDIC 敲定银行子公司稳定币规则，2027 年 1 月 18 日生效",

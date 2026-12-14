@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-13T05:43:18+08:00",
+  "updatedAt": "2026-12-15T05:38:00+08:00",
   "items": [
+    {
+      "id": "policy-20261214-uk-cma-whatsapp-ai-agents-interim-measures",
+      "title": "英国 CMA 暂令 Meta 保留第三方 AI Agent 的 WhatsApp 接入",
+      "summary": "英国竞争与市场管理局 12 月 14 日发布临时措施，要求 Meta 允许第三方通用 AI 助手和 Agent 向英国 +44 号码发送消息，条件不得差于 12 月 8 日 WhatsApp Business Platform 对其他企业的条款；Meta 须在五个工作日内修改相关条款。调查仍在进行，措施不代表 CMA 已认定 Meta 违反竞争法。",
+      "publishedAt": "2026-12-14",
+      "source": "英国竞争与市场管理局（CMA）",
+      "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+      "subCategory": "AI监管"
+    },
     {
       "id": "policy-20261211-us-nspm-19-cybersecurity",
       "title": "美国要求联邦机构清查互联网暴露系统，并调整网络事件报告",

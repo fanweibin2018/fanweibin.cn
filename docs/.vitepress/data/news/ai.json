@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-14T05:48:55+08:00",
+  "updatedAt": "2026-12-15T05:38:00+08:00",
   "items": [
+    {
+      "id": "ai-20261214-openai-skydive-computer-use",
+      "title": "OpenAI 推出 Skydive：用连续音视频流实时操作 macOS",
+      "summary": "OpenAI 12 月 14 日在 ChatGPT macOS 桌面端推出 Skydive，让模型持续接收桌面视频和语音流并实时点击、输入与导航，而非逐次请求截图。首批面向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 用户；官方称同模型 OSWorld 2.1 任务耗时由约 11 分钟降至约 2 分钟、准确率相近，这仍是厂商测试。",
+      "publishedAt": "2026-12-14",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/",
+      "subCategory": "Agent"
+    },
+    {
+      "id": "ai-20261214-deepseek-v4-1-flash-1214",
+      "title": "DeepSeek 更新 V4.1-Flash-1214，加入并行工具调用与电脑操作训练",
+      "summary": "DeepSeek 12 月 14 日将网页、App 和 API 切换至 V4.1-Flash-1214，deepseek-flash 调用名和价格不变，并开放模型权重。相较 1017 版，新版加入并行工具调用并针对电脑操作训练；官方基准使用 Claude Code harness、OSWorld 2.1 离线子集及私有数学集，性能提升应视为厂商测试。",
+      "publishedAt": "2026-12-14",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "subCategory": "大模型"
+    },
     {
       "id": "ai-20261212-openai-erh-lean-independent-checks",
       "title": "OpenAI 扩展黎曼假设 Lean 工件通过两组独立机器检查",

@@ -3,8 +3,35 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-15T05:38:00+08:00",
+  "updatedAt": "2026-12-16T05:43:15+08:00",
   "items": [
+    {
+      "id": "trade-20261215-congo-customs-hold-45-mining-exporters",
+      "title": "据路透：刚果（金）海关暂扣 45 家矿企出口货物",
+      "summary": "据路透社看到的一份 12 月 10 日官方通知，刚果（金）上加丹加省海关因燃油使用相关问题，要求暂扣南部铜钴矿带 45 家矿企的出口货物，直至企业向省级部门提交佐证文件。通知未说明受影响货量、金额或已有多少货物被扣，短期供应影响仍不确定。",
+      "publishedAt": "2026-12-15",
+      "source": "路透社",
+      "url": "https://www.reuters.com/world/africa/congo-restricts-exports-45-copper-cobalt-firms-over-fuel-use-2026-12-15/",
+      "subCategory": "贸易合规"
+    },
+    {
+      "id": "trade-20261215-us-vietnam-reciprocal-trade-substantial-conclusion",
+      "title": "美越“实质完成”互惠贸易协定谈判，具体税率尚未公布",
+      "summary": "美国与越南 12 月 14 日签署联合声明，确认已“实质完成”互惠、公平与平衡贸易协定谈判。越南政府称协定涵盖关税、进口许可、技术性贸易壁垒、海关合作、数字贸易和经济安全等，但工贸部尚未公布双方适用的具体税率；两国还须完成内部程序并准备协定签署和生效，企业目前不能按新安排申报。",
+      "publishedAt": "2026-12-15",
+      "source": "越南政府新闻网 / 美国白宫",
+      "url": "https://en.baochinhphu.vn/viet-nam-us-sign-reciprocol-trade-agreement-111261214220139397.htm",
+      "subCategory": "贸易政策"
+    },
+    {
+      "id": "trade-20261215-us-india-interim-bta-substantial-conclusion",
+      "title": "美印“实质完成”临时贸易协定谈判，签署与生效仍待后续程序",
+      "summary": "美国与印度宣布已“实质完成”临时双边贸易协定谈判。印度商务与工业部披露，拟议结果涵盖汽车零部件关税配额、部分飞机及零部件额外关税安排、药品关税待遇，以及标准和数字贸易合作；协议只有在最终文本签署并完成双方国内法律程序后才会生效，企业目前不能按拟议优惠申报。",
+      "publishedAt": "2026-12-15",
+      "source": "印度商务与工业部 / 美国贸易代表办公室",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658&lang=1&reg=3",
+      "subCategory": "贸易政策"
+    },
     {
       "id": "trade-20261214-us-china-truck-bed-covers-cvd-order",
       "title": "美国对中国货厢盖实施反补贴税令，其他企业税率为 43.43%",

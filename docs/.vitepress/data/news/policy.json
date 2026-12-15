@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-15T05:38:00+08:00",
+  "updatedAt": "2026-12-16T05:43:15+08:00",
   "items": [
+    {
+      "id": "policy-20261215-cn-workplace-hazard-regulation",
+      "title": "国务院公布事故隐患排查治理条例，高风险单位须每月检查",
+      "summary": "《生产安全事故隐患排查治理条例》自 2027 年 1 月 1 日施行。生产经营单位须明确各层级、各岗位责任，编制列明范围、内容、方法和频次的隐患清单，并对重大隐患报告、治理、验收形成闭环；高风险行业单位及从业人员超过 100 人的其他单位还须每月至少开展一次重大隐患检查。",
+      "publishedAt": "2026-12-15",
+      "source": "中国政府网",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
+      "subCategory": "产业政策"
+    },
+    {
+      "id": "policy-20261214-cn-consumption-tax-retail-stage",
+      "title": "消费税调整征收环节：汽车、摩托车、游艇和珠宝转到零售环节",
+      "summary": "财政部、海关总署和国家税务总局明确，自 2027 年 1 月 1 日起，小汽车、摩托车、游艇和贵重首饰及珠宝玉石在零售环节征收消费税；烟花爆竹在生产、委托加工、批发和进口环节征收，木制一次性筷子税目取消。二手交易不征消费税，贵重首饰及珠宝玉石自 2027 年 3 月 1 日起统一按调整后的征收环节和税率申报。",
+      "publishedAt": "2026-12-14",
+      "source": "财政部 / 海关总署 / 国家税务总局",
+      "url": "https://szs.mof.gov.cn/zhengcefabu/202612/t20261214_4006479.htm",
+      "subCategory": "税收政策"
+    },
     {
       "id": "policy-20261214-uk-cma-whatsapp-ai-agents-interim-measures",
       "title": "英国 CMA 暂令 Meta 保留第三方 AI Agent 的 WhatsApp 接入",

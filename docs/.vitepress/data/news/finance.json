@@ -3,8 +3,35 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-15T05:38:00+08:00",
+  "updatedAt": "2026-12-16T05:43:15+08:00",
   "items": [
+    {
+      "id": "finance-20261215-boe-systemic-sterling-stablecoin-framework",
+      "title": "英格兰银行敲定系统性英镑稳定币框架：24 小时赎回、发行上限 400 亿英镑",
+      "summary": "英格兰银行 12 月 15 日公布系统性英镑稳定币最终政策与《业务守则》文本：单一产品初始发行上限为 400 亿英镑，储备资产最多 70% 可投短期英国国债、至少 30% 须存放央行，完整赎回请求须在 24 小时内处理。该守则仍需英国政府先赋予法定信托权限后才会正式制定，不能视为已即时生效。",
+      "publishedAt": "2026-12-15",
+      "source": "英格兰银行",
+      "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+      "subCategory": "金融监管"
+    },
+    {
+      "id": "finance-20261215-china-november-economic-data",
+      "title": "国家统计局：11 月工业增长 4.6%，消费与投资继续分化",
+      "summary": "国家统计局 12 月 15 日公布，11 月规模以上工业增加值同比增长 4.6%，社会消费品零售总额增长 0.5%；1—11 月固定资产投资（不含农户）下降 8.9%，房地产开发投资下降 22.1%。生产端保持增长而消费和投资偏弱，这组数据为判断内需、制造业与地产链景气提供了新的月度依据。",
+      "publishedAt": "2026-12-15",
+      "source": "国家统计局",
+      "url": "https://www.stats.gov.cn/zwfwck/sjfb/202612/t20261215_1966084.html",
+      "subCategory": "宏观经济"
+    },
+    {
+      "id": "finance-20261215-us-november-ppi",
+      "title": "美国 11 月 PPI 环比下降 0.1%，能源下跌掩盖核心价格上涨",
+      "summary": "美国劳工统计局 12 月 15 日公布，11 月最终需求 PPI 经季调环比下降 0.1%、同比上涨 5.7%；商品价格下降 1.4%，其中能源下降 6.8%，而服务价格上涨 0.5%。剔除食品、能源和贸易服务后的指数环比仍上涨 0.4%、同比上涨 4.9%，显示单月总指数回落主要由能源价格推动。",
+      "publishedAt": "2026-12-15",
+      "source": "美国劳工统计局（BLS）",
+      "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261214-japan-boj-tankan-december",
       "title": "日本央行短观：大企业景气改善，但下一季预期回落",

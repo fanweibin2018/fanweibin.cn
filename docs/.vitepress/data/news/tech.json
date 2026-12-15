@@ -3,8 +3,26 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-15T05:38:00+08:00",
+  "updatedAt": "2026-12-16T05:43:15+08:00",
   "items": [
+    {
+      "id": "tech-20261215-pgbouncer-1-26-2-security-fixes",
+      "title": "PgBouncer 1.26.2 修复 10 个 CVE，涉及登录绕过与跨用户 SQL 执行",
+      "summary": "PgBouncer 12 月 15 日发布 1.26.2，官方要求所有用户升级。变更日志列出 10 个 CVE：部分 auth_query、HBA/LDAP 与 SCRAM 配置可造成未授权登录；transaction 和 statement pooling 的数据包转发竞态可让一个已登录客户端把 SQL 发往其他用户、其他数据库的连接，默认 session pooling 不受这一项竞态影响。",
+      "publishedAt": "2026-12-15",
+      "source": "PgBouncer 项目",
+      "url": "https://www.pgbouncer.org/changelog",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261215-openai-dynamic-weird-machine",
+      "title": "OpenAI 展示模型在运行时改写 NGINX 漏洞利用路径",
+      "summary": "OpenAI 在受控的高负载 Rocky Linux 环境中，让 GPT-6 Cyber 读取 CVE-2026-123007 暴露的堆内存并结合 NGINX 源码动态选择对象和后续动作。官方称硬编码脚本在所观察运行中全部停止，而模型驱动利用均达到代码执行；试验次数和完整测试框架未公开，因此仍是厂商自测，不能外推为所有环境都可稳定利用。F5 已在 NGINX Open Source 1.31.9 和 1.30.7 修复该漏洞。",
+      "publishedAt": "2026-12-15",
+      "source": "OpenAI / F5",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261214-modal-windows-sandboxes-beta",
       "title": "Modal 开放 Windows Sandboxes 公测，Agent 可沿用现有 API 操作 Windows",

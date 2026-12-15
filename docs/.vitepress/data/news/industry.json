@@ -3,8 +3,17 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-15T05:38:00+08:00",
+  "updatedAt": "2026-12-16T05:43:15+08:00",
   "items": [
+    {
+      "id": "industry-20261214-globalfoundries-fab82-agreements",
+      "title": "GlobalFoundries 为纽约 Fab 8.2 签署运营协议，首期 3.04 亿美元已到位",
+      "summary": "GlobalFoundries 披露，其美国子公司已于 12 月 10 日与美日战略投资项目设立的 ProjectCo 签署 Fab 8.2 建设、运营等协议；ProjectCo 已为截至 2027 年一季度的初始资本调用提供 3.04 亿美元。相较站内此前“获选运营方、拟获最高 210 亿美元”条目，新增事实是首座晶圆厂进入合同和资金执行阶段；Fab 8.2 的资产及建设运营成本由 ProjectCo 承担，GlobalFoundries 无需向其注资。",
+      "publishedAt": "2026-12-14",
+      "source": "GlobalFoundries（SEC 文件）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000275/a6-kfilingxfab82signing.htm",
+      "subCategory": "半导体"
+    },
     {
       "id": "industry-20261214-oracle-q2-fy27-ai-cloud-growth-cash-flow",
       "title": "Oracle 季度收入增长 38%，AI 云需求与融资压力并存",

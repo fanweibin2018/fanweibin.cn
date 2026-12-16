@@ -3,8 +3,26 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-16T05:43:15+08:00",
+  "updatedAt": "2026-12-17T05:43:12+08:00",
   "items": [
+    {
+      "id": "trade-20261216-us-section-232-batteries-comments",
+      "title": "美国电池及储能系统 Section 232 调查开放公众意见",
+      "summary": "美国商务部就 11 月 3 日启动的电池进口国家安全调查征求意见，范围包括电池及零部件、储能系统、逆变器等电力转换设备、电容器和电池管理系统，意见截止 2027 年 1 月 6 日。该公告建立调查记录并征集证据，尚未加征关税或实施其他进口限制；相关进口商和项目方可据供应链、产能与替代周期提交材料。",
+      "publishedAt": "2026-12-16",
+      "source": "美国联邦公报",
+      "url": "https://www.federalregister.gov/d/2026-25552",
+      "subCategory": "贸易政策"
+    },
+    {
+      "id": "trade-20261216-eu-india-fta-signed",
+      "title": "欧盟与印度正式签署自由贸易协定，仍待内部批准程序",
+      "summary": "欧盟与印度 12 月 16 日在布鲁塞尔正式签署自由贸易协定；相较站内 12 月 9 日“欧盟理事会授权签署”条目，新增事实是签署已按计划完成。协定仍须欧洲议会同意、欧盟理事会作出缔结决定，并在双方完成临时适用所需内部程序后才能执行，企业当前不能按协定新税率报关。",
+      "publishedAt": "2026-12-16",
+      "source": "欧盟委员会",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+      "subCategory": "贸易政策"
+    },
     {
       "id": "trade-20261215-congo-customs-hold-45-mining-exporters",
       "title": "据路透：刚果（金）海关暂扣 45 家矿企出口货物",

@@ -3,8 +3,17 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-16T05:43:15+08:00",
+  "updatedAt": "2026-12-17T05:43:12+08:00",
   "items": [
+    {
+      "id": "policy-20261216-eu-gber-2027",
+      "title": "欧盟通过新版国家援助集体豁免规则，2027 年起适用",
+      "summary": "欧盟委员会 12 月 16 日通过新版《一般集体豁免条例》（GBER），自 2027 年 1 月 1 日起适用；符合指定类别和条件的成员国援助可免于事前通知和委员会批准。2025 年该框架覆盖 6467 项措施、对应 695.7 亿欧元支出；它是简化审批的条件框架，并非自动拨款，具体项目仍须满足适用类别和限制。",
+      "publishedAt": "2026-12-16",
+      "source": "欧盟委员会",
+      "url": "https://competition-policy.ec.europa.eu/state-aid/gber-review_en",
+      "subCategory": "海外政策"
+    },
     {
       "id": "policy-20261215-cn-workplace-hazard-regulation",
       "title": "国务院公布事故隐患排查治理条例，高风险单位须每月检查",

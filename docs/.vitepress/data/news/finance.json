@@ -3,8 +3,17 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-16T05:43:15+08:00",
+  "updatedAt": "2026-12-17T05:43:12+08:00",
   "items": [
+    {
+      "id": "finance-20261216-bis-ai-debt-holders-risk",
+      "title": "BIS：样本内 AI 相关债务升至 1.5 万亿美元，逾六分之一持有人难追踪",
+      "summary": "国际清算银行对 81 家上市借款人及数据中心载体估算，覆盖的 AI 相关债务从 2025 年末约 1.2 万亿美元增至 2026 年中约 1.5 万亿美元；银行和私募信贷约持有 30%，保险机构 18%，投资基金 16%，另有逾六分之一无法识别最终持有人。持有人结构部分依赖估算，压力测试按历史损失率映射且未计二轮传染，并非对未来损失的预测。",
+      "publishedAt": "2026-12-16",
+      "source": "国际清算银行（BIS）",
+      "url": "https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk",
+      "subCategory": "风险事件"
+    },
     {
       "id": "finance-20261215-boe-systemic-sterling-stablecoin-framework",
       "title": "英格兰银行敲定系统性英镑稳定币框架：24 小时赎回、发行上限 400 亿英镑",

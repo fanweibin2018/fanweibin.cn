@@ -3,8 +3,44 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-16T05:43:15+08:00",
+  "updatedAt": "2026-12-17T05:43:12+08:00",
   "items": [
+    {
+      "id": "tech-20261216-kubernetes-1-38",
+      "title": "Kubernetes 1.38 发布，Pod 级资源与原地调整转为稳定功能",
+      "summary": "Kubernetes 1.38 包含 69 项增强，其中 12 项进入 Stable、28 项进入 Beta、29 项进入 Alpha。Linux 节点默认启用稳定版 Pod 级 CPU、内存和大页预算及原地调整；升级前还需检查 LimitedSwap 行为、被移除的旧 API、WebSocket 退出开关和过时 feature gate，不能把版本更新当作无差异替换。",
+      "publishedAt": "2026-12-16",
+      "source": "Kubernetes 项目",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "subCategory": "开源生态"
+    },
+    {
+      "id": "tech-20261216-cloudflare-workers-oidc-bindings",
+      "title": "Cloudflare Workers 开测联邦凭据绑定，外部云凭证不进入应用内存",
+      "summary": "Cloudflare 在 Workers 运行时开放测试 federated_credentials 和 oidc_tokens 两类绑定：前者以受限 fetch 接口内置支持 AWS、Google Cloud、Anthropic 和 OpenAI，使 OIDC 令牌及换取的短期凭据不暴露给 Worker；后者可返回原始 JWT，安全边界更弱。服务使用 5 分钟 OIDC JWT，目前仍为 Open Beta。",
+      "publishedAt": "2026-12-16",
+      "source": "Cloudflare",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "subCategory": "开发者平台"
+    },
+    {
+      "id": "tech-20261215-oracle-xml-database-cve-2026-127507",
+      "title": "Oracle 修补无需认证的 XML Database 高危漏洞",
+      "summary": "Oracle 12 月安全更新修补 CVE-2026-127507：风险矩阵给出 CVSS 3.1 评分 9.8，攻击者无需认证即可经 HTTPS 从网络触发，机密性、完整性和可用性影响均为高。受影响范围为 Database 19.3—19.32、21.3—21.24 和 23.4.0—23.26.3；Oracle 建议尽快应用补丁并保持受支持版本，公告未称该漏洞已遭在野利用。",
+      "publishedAt": "2026-12-15",
+      "source": "Oracle",
+      "url": "https://www.oracle.com/security-alerts/cspudec2026.html",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261215-gitlab-cve-2026-151084-exiftool",
+      "title": "GitLab 修补 ExifTool 代码执行链，自建实例需同步升级组件",
+      "summary": "GitLab 发布 19.6.4、19.5.11 和 19.4.13，修复 CVE-2026-151084：ExifTool 13.20 至 13.68 之前的版本在复制图像标签时可从特制 JSON 元数据求值 Perl 代码，特定 GitLab 条件下可能导致代码执行。自编译实例除升级 GitLab 外还须确认 ExifTool 至少为 13.68；GitLab.com 已修补，Dedicated 客户无需操作。",
+      "publishedAt": "2026-12-15",
+      "source": "GitLab",
+      "url": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261215-pgbouncer-1-26-2-security-fixes",
       "title": "PgBouncer 1.26.2 修复 10 个 CVE，涉及登录绕过与跨用户 SQL 执行",

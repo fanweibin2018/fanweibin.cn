@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-16T05:43:15+08:00",
+  "updatedAt": "2026-12-17T05:43:12+08:00",
   "items": [
+    {
+      "id": "industry-20261216-micron-apple-memory-agreements",
+      "title": "苹果与美光签订约 85 亿美元美国存储器采购合作",
+      "summary": "苹果与美光签署一组战略协议，约 85 亿美元直接财务承诺用于采购美光弗吉尼亚州 Manassas 工厂产品；双方还将为苹果自研 5G 调制解调器开发采用 1α 工艺的 LPDDR5X，计划 2028 年投产并延续至 2030 年以后。该金额是采购承诺而非已经确认的收入，投产时间和扩产效果仍属前瞻计划。",
+      "publishedAt": "2026-12-16",
+      "source": "美光科技",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
+      "subCategory": "半导体产业"
+    },
+    {
+      "id": "industry-20261216-stmicro-aws-laser-supply",
+      "title": "意法半导体与 AWS 达成第二份多年期数十亿美元激光器供货协议",
+      "summary": "意法半导体披露与 AWS 的第二份多年期、数十亿美元商业合作，将规模化供应用于 AI 数据中心光互连的磷化铟连续波激光器。意法半导体同时向 AWS 发行最多 1360 万股认股权证，七年内可行使，归属主要与 AWS 的激光器采购付款挂钩；协议金额描述的是合作规模，不等于已实现收入。",
+      "publishedAt": "2026-12-16",
+      "source": "意法半导体（SEC 文件）",
+      "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_6k-2.htm",
+      "subCategory": "半导体产业"
+    },
     {
       "id": "industry-20261214-globalfoundries-fab82-agreements",
       "title": "GlobalFoundries 为纽约 Fab 8.2 签署运营协议，首期 3.04 亿美元已到位",

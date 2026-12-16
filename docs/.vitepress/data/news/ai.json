@@ -3,8 +3,26 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-16T05:43:15+08:00",
+  "updatedAt": "2026-12-17T05:43:12+08:00",
   "items": [
+    {
+      "id": "ai-20261216-google-gemini-live-1-duplex-1",
+      "title": "Google 发布 Gemini Live 1 与 Duplex 1，全双工模型可同时听、看、说",
+      "summary": "Google 发布面向生产语音 Agent 的 Gemini Live 1，以及可在说话时持续接收音频和视频的 Gemini Live Duplex 1；两者均可在 AI Studio 和 Live Interactions API 使用。Live 1 支持 70 多种语言和 2000 多种声音，Duplex 1 主要针对英语优化，并通过 WebRTC 或 WebSocket 接入；基准结果来自 Google 及合作评测，不能视为所有场景的独立性能结论。",
+      "publishedAt": "2026-12-16",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "subCategory": "多模态"
+    },
+    {
+      "id": "ai-20261216-perplexity-hydra-1-flash",
+      "title": "Perplexity 开放 Hydra 1 Flash 权重与多智能体研究框架",
+      "summary": "Perplexity 发布面向单智能体和多智能体网络研究的 Hydra 1 Flash：模型为 321B 参数 MoE，每个 Token 从 288 个专家中激活 8 个，并提供合并后的 FP8-GPTQ 权重、Rust 运行框架和源码。多智能体可共享消息板并并行检索，但模型体量仍要求重型推理硬件，官方与外部评测也依赖特定检索工具和运行框架，不能直接外推到通用任务。",
+      "publishedAt": "2026-12-16",
+      "source": "Perplexity（Hugging Face 模型卡）",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "subCategory": "开源模型"
+    },
     {
       "id": "ai-20261215-metr-monitorability-off-task",
       "title": "METR：Agent 隐藏被要求执行的副任务能力提高，监控器也同步变强",

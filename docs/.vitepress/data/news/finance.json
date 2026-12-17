@@ -3,8 +3,35 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-17T05:43:12+08:00",
+  "updatedAt": "2026-12-18T05:43:46+08:00",
   "items": [
+    {
+      "id": "finance-20261217-ecb-rate-hike",
+      "title": "欧洲央行再加息 25 个基点，存款利率升至 2.75%",
+      "summary": "欧洲央行将三项关键利率各上调 25 个基点，12 月 23 日起存款便利、主要再融资和边际贷款利率分别升至 2.75%、2.90% 和 3.15%。工作人员把 2026 年和 2027 年通胀预测均上调至 3.1%，主要归因于能源价格持续偏高；欧洲央行仍强调逐次会议决策，未预先承诺后续利率路径。",
+      "publishedAt": "2026-12-17",
+      "source": "欧洲央行",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "subCategory": "政策利率"
+    },
+    {
+      "id": "finance-20261217-boe-rate-hold",
+      "title": "英国央行以 5 比 4 维持 4% 利率，四名委员支持继续加息",
+      "summary": "英国央行以 5 比 4 的表决维持 Bank Rate 在 4%，四名委员主张加息 25 个基点至 4.25%。英国 11 月 CPI 通胀率为 3.6%，央行预计 2027 年年中约为 4%；在 11 月已加息后，多数委员认为证据不足以支持连续加息，但表示最快 2 月仍可能再次加息。",
+      "publishedAt": "2026-12-17",
+      "source": "英格兰银行",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content",
+      "subCategory": "政策利率"
+    },
+    {
+      "id": "finance-20261217-sec-form-pf-private-credit",
+      "title": "SEC 工作人员研究：Form PF 样本私募信贷基金集中度更高",
+      "summary": "美国 SEC 经济与风险分析部门一篇工作人员论文基于截至 2025 年的 Form PF 数据发现，在 979 只将逾半已部署资本归为私募信贷策略的样本基金中，总资产约 4380 亿美元，前 25 只占 27.7%；其杠杆率 90 分位数为 3.2，按总资产加权的组合公司 PIK 或零息借款占比为 5.1%，均高于私募股权对照组。该样本只覆盖需填报 Form PF Section 4 的部分基金，结论不代表整个市场或 SEC 正式立场。",
+      "publishedAt": "2026-12-17",
+      "source": "美国 SEC 经济与风险分析部门",
+      "url": "https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/select-information-private-credit-private-equity-funds-form-pf",
+      "subCategory": "金融监管"
+    },
     {
       "id": "finance-20261216-bis-ai-debt-holders-risk",
       "title": "BIS：样本内 AI 相关债务升至 1.5 万亿美元，逾六分之一持有人难追踪",

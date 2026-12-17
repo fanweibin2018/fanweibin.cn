@@ -3,8 +3,44 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-17T05:43:12+08:00",
+  "updatedAt": "2026-12-18T05:43:46+08:00",
   "items": [
+    {
+      "id": "tech-20261217-nodejs-json-parse-cve-2026-143945",
+      "title": "Node.js 26.15.1 修复 JSON.parse 关键内存破坏漏洞",
+      "summary": "Node.js 项目披露 CVE-2026-143945：所有早于 26.15.1 的 26.x 版本在解析特制的畸形 JSON 时可能发生内存破坏，未认证请求可致进程崩溃，项目安全团队还在官方 26.15.0 二进制上复现了特定条件下的代码执行。Node.js 22、24 不受影响；26.x 用户应升级至 26.15.1，并重启服务及重建使用旧基础镜像的容器。",
+      "publishedAt": "2026-12-17",
+      "source": "Node.js 项目",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261217-hashicorp-hcp-terraform-investigation-complete",
+      "title": "HashiCorp 完成 HCP Terraform 事件调查，少量组织令牌疑遭滥用",
+      "summary": "相较此前仍在调查的进展，HashiCorp 称已完成 HCP Terraform 客户数据访问调查：未发现平台或密码系统遭入侵，也未发现官方发布制品被篡改；但少量客户组织存在 API 令牌被恶意使用的迹象，令牌来源尚未说明。公司已重建托管与部署基础设施、轮换凭据和内部密钥并恢复服务，所有 workspace 的 auto-apply 仍需客户自行重新启用。",
+      "publishedAt": "2026-12-17",
+      "source": "HashiCorp",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-17-2026/78844/1",
+      "subCategory": "供应链安全"
+    },
+    {
+      "id": "tech-20261217-php-security-releases",
+      "title": "PHP 五个受支持分支发布安全更新，修复代码执行与转义绕过",
+      "summary": "PHP 发布 8.2.37、8.3.38、8.4.29、8.5.14 与 8.6.1，修复两项仅影响 mod_php、已在特定内部重定向或子请求条件下复现代码执行的内存破坏漏洞；同时修复 gb18030 MySQL 转义绕过导致的 SQL 注入和旧字符集 shell 转义绕过。FPM 和 CGI 不受前两项影响，但仍需评估并修复其余漏洞。",
+      "publishedAt": "2026-12-17",
+      "source": "PHP 项目",
+      "url": "https://www.php.net/archive/2026.php#2026-12-17-1",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261216-drupal-jsonapi-cve-2026-154269",
+      "title": "Drupal 修复 JSON:API 关键信息泄露漏洞，官方称已遭在野利用",
+      "summary": "Drupal 披露 CVE-2026-154269：核心 JSON:API 模块对受限数据和值的访问检查不足，官方称漏洞已遭在野利用；未安装该模块的站点不受影响。受影响站点应升级至 12.0.1、11.5.1、11.4.15 或例外回补版 10.6.24，暂不能升级可卸载 JSON:API；Drupal Steward 只能拦截部分已知路径。",
+      "publishedAt": "2026-12-16",
+      "source": "Drupal 项目",
+      "url": "https://www.drupal.org/sa-core-2026-020",
+      "subCategory": "安全漏洞"
+    },
     {
       "id": "tech-20261216-kubernetes-1-38",
       "title": "Kubernetes 1.38 发布，Pod 级资源与原地调整转为稳定功能",

@@ -3,8 +3,44 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-17T05:43:12+08:00",
+  "updatedAt": "2026-12-18T05:43:46+08:00",
   "items": [
+    {
+      "id": "industry-20261217-micron-marcy-hbm-packaging",
+      "title": "美光拟投 250 亿美元在纽约建设 HBM 先进封装基地",
+      "summary": "美光宣布计划在纽约州 Marcy 投资 250 亿美元建设面向高带宽内存的先进封装研发和量产基地，目标 2031 年开始生产；与 Wolfspeed 的相关协议总值 6 亿美元，并拟于 2028 年先在现有洁净室建立低产量试验线。投资、建设和投产时间均为公司计划。",
+      "publishedAt": "2026-12-17",
+      "source": "美光科技",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx",
+      "subCategory": "半导体产业"
+    },
+    {
+      "id": "industry-20261217-tsmc-texas-2nm-fab",
+      "title": "TSMC 拟投约 226 亿美元在得州建设 2 纳米晶圆厂",
+      "summary": "TSMC 宣布计划在得州 Brazos County 建设采用 2 纳米技术的晶圆厂，预计资本支出约 226 亿美元；公司称已启动土地购买，并通过向供应链订购定制设备和长交期厂务部件开展场外前期工作。投资额和建设进度仍为公司计划。",
+      "publishedAt": "2026-12-17",
+      "source": "TSMC",
+      "url": "https://pr.tsmc.com/english/news/3364",
+      "subCategory": "半导体产业"
+    },
+    {
+      "id": "industry-20261217-papua-lng-fid",
+      "title": "Papua LNG 作出最终投资决定，项目资本支出约 140 亿美元",
+      "summary": "TotalEnergies、ExxonMobil、Santos 等合作方对 Papua LNG 作出最终投资决定；项目资本支出约 140 亿美元，名义产能包括三条新电驱液化线和既有 PNG LNG 设施，预计平均年产 560 万吨 LNG，首批天然气计划于 2031 年底产出。最终投资决定是已经发生的动作，产量与投产时间仍属前瞻安排。",
+      "publishedAt": "2026-12-17",
+      "source": "TotalEnergies",
+      "url": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/?lang=eng",
+      "subCategory": "公司动态"
+    },
+    {
+      "id": "industry-20261217-rocket-lab-iridium-acquisition-completed",
+      "title": "Rocket Lab 完成收购 Iridium，业务延伸至卫星通信网络运营",
+      "summary": "Rocket Lab 于 12 月 17 日完成对 Iridium 的收购，Iridium 成为其旗下公司；据公司披露，交易纳入现有 66 颗低轨卫星、L 波段频谱权和超过 262 万活跃用户。下一代星座扩容等效果仍是公司计划。",
+      "publishedAt": "2026-12-17",
+      "source": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/",
+      "subCategory": "企业并购"
+    },
     {
       "id": "industry-20261216-micron-apple-memory-agreements",
       "title": "苹果与美光签订约 85 亿美元美国存储器采购合作",

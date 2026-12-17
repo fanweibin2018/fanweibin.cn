@@ -3,8 +3,26 @@
   "slug": "policy",
   "title": "政策信息",
   "description": "国家与地方政策、监管动态、产业扶持与合规要求。",
-  "updatedAt": "2026-12-17T05:43:12+08:00",
+  "updatedAt": "2026-12-18T05:43:46+08:00",
   "items": [
+    {
+      "id": "policy-20261217-cn-nuclear-zero-carbon-certificates",
+      "title": "核电零碳电力证书 2027 年起核发，现阶段暂不交易",
+      "summary": "国家发展改革委、国家能源局建立核电零碳电力证书制度，自 2027 年 1 月 1 日施行。证书可用于非化石能源电力消费声明和产品碳足迹管理，以机组为单位按月对全部核电电量核发，1 张对应 1000 千瓦时、有效期 2 年；现阶段与可再生能源绿证分开统计，随核电电量划转但暂不交易。",
+      "publishedAt": "2026-12-17",
+      "source": "国家发展改革委 / 国家能源局",
+      "url": "https://gbdy.ndrc.gov.cn/gbdyzcjd/202612/t20261217_1410680.html",
+      "subCategory": "绿色发展"
+    },
+    {
+      "id": "policy-20261217-eu-machinery-harmonised-standards",
+      "title": "欧盟为新机械法规采用约 800 项协调标准，2027 年 1 月换轨",
+      "summary": "欧盟委员会采用支持新《机械法规》的约 800 项协调标准，覆盖工业机器人、3D 打印机、农机和电动工具，并纳入新的机械网络安全标准。按所列标准设计、制造和测试的产品，可就标准覆盖的健康与安全要求获得符合性推定；决定拟于 12 月 31 日刊登《欧盟官方公报》，新法规将于 2027 年 1 月 20 日取代现行机械指令。",
+      "publishedAt": "2026-12-17",
+      "source": "欧盟委员会",
+      "url": "https://single-market-economy.ec.europa.eu/news/commission-adopts-list-harmonised-standards-simplify-compliance-and-reduce-costs-machinery-2026-12-17_en",
+      "subCategory": "海外政策"
+    },
     {
       "id": "policy-20261216-eu-gber-2027",
       "title": "欧盟通过新版国家援助集体豁免规则，2027 年起适用",

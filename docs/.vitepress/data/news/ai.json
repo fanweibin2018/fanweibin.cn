@@ -3,8 +3,44 @@
   "slug": "ai",
   "title": "AI 与大模型",
   "description": "大模型、Agent、AI 编程、推理框架、开源模型的发布与落地。",
-  "updatedAt": "2026-12-17T05:43:12+08:00",
+  "updatedAt": "2026-12-18T05:43:46+08:00",
   "items": [
+    {
+      "id": "ai-20261217-mistral-5-nano-flash-preview",
+      "title": "Mistral 开放 Mistral 5 Nano 与 Flash 预览权重",
+      "summary": "Mistral 与 NVIDIA 联合发布 Mistral 5 Nano 和 Flash 开放权重预览版。Nano 为 95.2B 总参数、6.7B 激活参数，支持 100 万 Token 上下文，模型卡称可在单张 H100 或 H200 上运行；Flash 为 422.1B 总参数、24.1B 激活参数。两款模型采用 Mistral 5 Ecosystem Open-Weight License，经营模型托管服务或年营收超过 10 亿美元的机构需另签协议；性能与安全结果仍主要来自厂商及其引用评测。",
+      "publishedAt": "2026-12-17",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "subCategory": "开源模型"
+    },
+    {
+      "id": "ai-20261217-thinking-machines-inkling-interaction",
+      "title": "Thinking Machines Lab 开放 Inkling Interaction 实时对话试用",
+      "summary": "Thinking Machines Lab 开放 Inkling Interaction Playground 试用。其 fork-based 并行解码机制让主音视频对话流持续运行，同时由短期分支调用工具或启动后台会话，再把结果合回对话。Playground 目前只面向美国境内成年用户并要求验证付款方式，Interaction API 仍仅向少量设计伙伴开放；官方也提示长工具链、视频帧率和文字识别仍有限制。",
+      "publishedAt": "2026-12-17",
+      "source": "Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "subCategory": "Agent"
+    },
+    {
+      "id": "ai-20261217-anthropic-claude-conjectures",
+      "title": "Anthropic 开放数百条 Claude 生物学猜想，并设最高 1 亿美元资助",
+      "summary": "Anthropic 的分子生物学团队用多组 Claude Agent 分析公开基因组数据，在数万个候选发现中筛出数百条猜想，开放其主张、证据和后续实验建议，并启动最高 1 亿美元的研究资助。Anthropic 将这些内容定义为尚未由实验确认的猜想，另称内部实验只对其中四项取得初步支持证据，因此不能表述为数百项发现已经得到验证。",
+      "publishedAt": "2026-12-17",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "subCategory": "AI 科研"
+    },
+    {
+      "id": "ai-20261216-amazon-llm-machine-code-verification",
+      "title": "Amazon 用 LLM 完成 11 个后量子密码二进制的形式化验证",
+      "summary": "Amazon Science 披露，Claude Opus 5.5 为 mlkem-native 和 mldsa-native 的 11 个完整二进制生成机器码级形式证明，每个构建从规格形式化到完成证明最多用时三天。团队在 HOL Light 与 HolLean 中重放证明，并把 AI 编写的规格同由 FIPS 标准转换的规格做等价检查；另一项实验中，模型直接编写并证明的三类 ML-KEM 汇编实现，在官方测试中比既有优化基线快约 1.2 至 1.6 倍。结果仍是密码学库案例，尚不能外推到任意程序。",
+      "publishedAt": "2026-12-16",
+      "source": "Amazon Science",
+      "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+      "subCategory": "AI 科研"
+    },
     {
       "id": "ai-20261216-google-gemini-live-1-duplex-1",
       "title": "Google 发布 Gemini Live 1 与 Duplex 1，全双工模型可同时听、看、说",

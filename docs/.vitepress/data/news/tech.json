@@ -3,8 +3,17 @@
   "slug": "tech",
   "title": "科技新闻",
   "description": "前沿科技、互联网产品、芯片硬件、开源生态。",
-  "updatedAt": "2026-12-18T05:43:46+08:00",
+  "updatedAt": "2026-12-19T05:45:00+08:00",
   "items": [
+    {
+      "id": "tech-20261217-pytorch-2-16",
+      "title": "PyTorch 2.16 发布，分布式传输支持 Mooncake 并强化 AOT 部署",
+      "summary": "PyTorch 2.16 为 torch.distributed._transport 加入 Mooncake 后端和多对等端连接，为 TCPStore 与 NCCL TCP 提供可选 TLS，并扩展面向推理服务的预编译与 AOTInductor CUDA Graph 重放。新版本还提供 CUDA 13.5、ROCm 10.2 软件包，并把 Apple Silicon 的注意力、LSTM 和 FFT 移至原生 Metal 内核；迁移前需注意旧版 nccl-legacy 后端已移除。",
+      "publishedAt": "2026-12-17",
+      "source": "PyTorch Foundation",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "subCategory": "开源生态"
+    },
     {
       "id": "tech-20261217-nodejs-json-parse-cve-2026-143945",
       "title": "Node.js 26.15.1 修复 JSON.parse 关键内存破坏漏洞",
@@ -30,6 +39,15 @@
       "publishedAt": "2026-12-17",
       "source": "PHP 项目",
       "url": "https://www.php.net/archive/2026.php#2026-12-17-1",
+      "subCategory": "安全漏洞"
+    },
+    {
+      "id": "tech-20261216-barracuda-esg-cve-2026-151754",
+      "title": "Barracuda ESG 未认证命令注入已遭利用，修补后仍需排查入侵",
+      "summary": "Barracuda 披露 CVE-2026-151754：可访问 Email Security Gateway Web 界面的未认证攻击者能借日志内容触发任意命令，厂商已在少量设备观察到攻击者取得 root、植入持久文件并删除日志。9.2.x—9.4.x 应确认已应用 BNSF-40690，9.1.x 及更早版本须升级至 9.4.0.033；补丁只能阻止后续利用，不能清除既有入侵痕迹。",
+      "publishedAt": "2026-12-16",
+      "source": "Barracuda",
+      "url": "https://trust.barracuda.com/security/cve-2026-151754",
       "subCategory": "安全漏洞"
     },
     {

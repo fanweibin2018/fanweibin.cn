@@ -3,8 +3,35 @@
   "slug": "trade",
   "title": "外贸资讯",
   "description": "亚马逊、TikTok Shop、阿里国际站、Shopify 等平台政策与跨境电商市场、独立站、物流支付、关税法规、选品趋势。",
-  "updatedAt": "2026-12-18T05:43:46+08:00",
+  "updatedAt": "2026-12-19T05:45:00+08:00",
   "items": [
+    {
+      "id": "trade-20261218-us-bis-entity-list-47",
+      "title": "美国 BIS 将 47 个实体列入实体清单，终版规则已生效",
+      "summary": "美国商务部工业与安全局把分布在中国、日本、马来西亚、新加坡、韩国、台湾等 12 个法域的 47 个实体列入实体清单，规则自 12 月 18 日生效。向这些实体出口、再出口或境内转移所有受 EAR 管辖物项均须申请许可，审查政策为推定拒绝；部分涉及先进计算转运的实体带 Footnote 4，范围还覆盖符合规定的外国制造物项。",
+      "publishedAt": "2026-12-18",
+      "source": "美国联邦公报",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+      "subCategory": "出口管制"
+    },
+    {
+      "id": "trade-20261218-amazon-us-prepaid-return-labels",
+      "title": "亚马逊美国站自配送退货全面要求预付标签",
+      "summary": "亚马逊美国站自 12 月 18 日起要求除 Heavy and Bulky 商品临时例外外，所有自配送退货使用预付退货标签，原先由买家付邮费的仅地址标签不再合规。卖家须在国内退货请求提出后 7 个日历日内上传预付标签，或全额退款且无需退回；逾期时亚马逊可能代发无需退货退款并从卖家账户扣款。",
+      "publishedAt": "2026-12-18",
+      "source": "Amazon Seller Central",
+      "url": "https://sellercentral.amazon.com/help/hub/reference/external/G200708210?locale=en_us",
+      "subCategory": "平台政策"
+    },
+    {
+      "id": "trade-20261217-eu-russia-sanctions-package-22",
+      "title": "欧盟通过第 22 轮对俄制裁，并将经济制裁延长至 2029 年底",
+      "summary": "欧盟理事会通过第 22 轮对俄制裁，新增 163 项个人和实体列名、冻结 6 家更多俄罗斯银行的资产，并对另外 63 家俄罗斯及第三国金融机构实施交易禁令；还首次对吉尔吉斯斯坦启用加密资产反规避工具。现有经济制裁有效期延长 36 个月至 2029 年 12 月底，涉及欧盟业务的企业需据新名单和交易限制更新合规筛查。",
+      "publishedAt": "2026-12-17",
+      "source": "欧盟理事会",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+      "subCategory": "贸易合规"
+    },
     {
       "id": "trade-20261217-eu-china-welding-wire-antidumping",
       "title": "欧盟对中国硅锰焊丝征收 75.2%—102.4% 最终反倾销税",

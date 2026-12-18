@@ -3,8 +3,35 @@
   "slug": "finance",
   "title": "投资与财经",
   "description": "宏观经济、A 股 / 港股 / 美股、一级市场融资、行业研报观点。",
-  "updatedAt": "2026-12-18T05:43:46+08:00",
+  "updatedAt": "2026-12-19T05:45:00+08:00",
   "items": [
+    {
+      "id": "finance-20261218-boj-policy-rate-1-5",
+      "title": "日本央行将隔夜拆借利率指引设为约 1.5%",
+      "summary": "日本央行以 7 比 2 决定把无担保隔夜拆借利率指引设为约 1.5%，新指引自 12 月 21 日起生效；配套的补充存款便利利率和基本贷款利率分别调整为 1.5% 和 1.75%。央行称将随经济、物价和金融状况继续加息，同时根据基线情景实现概率和风险判断调整时点与节奏。",
+      "publishedAt": "2026-12-18",
+      "source": "日本央行",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "subCategory": "政策利率"
+    },
+    {
+      "id": "finance-20261218-fincen-identity-suspicious-activity",
+      "title": "FinCEN：2025 年身份相关可疑活动申报涉及约 3190 亿美元",
+      "summary": "美国金融犯罪执法网络分析 2019—2025 年约 2850 万份《银行保密法》报告，称 2025 年约 230 万份身份相关报告涉及约 3190 亿美元，占当年全部报告的 46%。这些金额是金融机构申报的可疑活动金额，可包含未遂与已完成交易、收付款双向金额及持续或修订申报，并不等同于已确认犯罪金额或实际损失。",
+      "publishedAt": "2026-12-18",
+      "source": "美国金融犯罪执法网络（FinCEN）",
+      "url": "https://www.fincen.gov/sites/default/files/100/FTA-Fraud-Dominates-Threat-Landscape.pdf",
+      "subCategory": "金融监管"
+    },
+    {
+      "id": "finance-20261218-us-q3-current-account",
+      "title": "美国三季度经常账户逆差扩大 39% 至 3614 亿美元",
+      "summary": "美国经济分析局称，2026 年第三季度经季节调整的经常账户逆差较修订后的第二季度扩大 1014 亿美元至 3614 亿美元，占当季名义 GDP 的 4.4%，扩大主要来自商品逆差。季末美国净国际投资头寸为负 23.18 万亿美元；前者是季度流量、后者是季末存量，两项口径不能直接相加。",
+      "publishedAt": "2026-12-18",
+      "source": "美国经济分析局（BEA）",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "subCategory": "宏观经济"
+    },
     {
       "id": "finance-20261217-ecb-rate-hike",
       "title": "欧洲央行再加息 25 个基点，存款利率升至 2.75%",
@@ -31,6 +58,15 @@
       "source": "美国 SEC 经济与风险分析部门",
       "url": "https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/select-information-private-credit-private-equity-funds-form-pf",
       "subCategory": "金融监管"
+    },
+    {
+      "id": "finance-20261217-taiwan-rate-hike-housing-credit",
+      "title": "台湾央行升息 12.5 个基点，并调整住房信贷限制",
+      "summary": "台湾央行一致决定把贴放利率由 2% 调高至 2.125%，担保放款融通利率和短期融通利率分别调至 2.5% 与 4.375%，均自 12 月 18 日生效。央行同时取消自然人第二户住房贷款成数上限，并把法人、高价住宅、自然人第三户及以上和余屋贷款的成数上限由 30% 提高至 40%；这并非全面取消房地产信贷管制。",
+      "publishedAt": "2026-12-17",
+      "source": "台湾央行",
+      "url": "https://www.cbc.gov.tw/en/cp-448-197377-c4caa-2.html",
+      "subCategory": "政策利率"
     },
     {
       "id": "finance-20261216-bis-ai-debt-holders-risk",

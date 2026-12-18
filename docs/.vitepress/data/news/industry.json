@@ -3,8 +3,26 @@
   "slug": "industry",
   "title": "行业新闻",
   "description": "企业服务、SaaS、云计算、制造业、消费互联网的产业动态。",
-  "updatedAt": "2026-12-18T05:43:46+08:00",
+  "updatedAt": "2026-12-19T05:45:00+08:00",
   "items": [
+    {
+      "id": "industry-20261218-amkor-songdo-test-facility",
+      "title": "Amkor 韩国宋岛半导体测试设施竣工，约 2 亿美元投资落地",
+      "summary": "韩国工业通商资源部披露，Amkor Technology Korea 在仁川宋岛完成约 2 亿美元外商直接投资建设的半导体测试设施。该设施共 4 层、建筑面积 4.62 万平方米，配置 4 条生产线、洁净室和测试设备；2027 年量产及约 1000 个新增岗位仍是后续计划。",
+      "publishedAt": "2026-12-18",
+      "source": "韩国工业通商资源部",
+      "url": "https://www.motir.go.kr/kor/article/ATCL8764a1224/155119285/view",
+      "subCategory": "半导体产业"
+    },
+    {
+      "id": "industry-20261218-madison-air-ebm-papst-acquisition",
+      "title": "Madison Air 以约 44.3 亿欧元完成收购 ebm-papst",
+      "summary": "Madison Air 完成对风机、电机及通风冷却组件制造商 ebm-papst 的收购。公司向 SEC 披露，交割现金对价约 44.288 亿欧元，按交割日汇率约合 47.45 亿美元，仍可能按协议作交割后调整；交易已完成，但公司所称市场扩张和协同收益仍属前瞻预期。",
+      "publishedAt": "2026-12-18",
+      "source": "Madison Air / 美国 SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026080237/mair-20261217.htm",
+      "subCategory": "企业并购"
+    },
     {
       "id": "industry-20261217-micron-marcy-hbm-packaging",
       "title": "美光拟投 250 亿美元在纽约建设 HBM 先进封装基地",
@@ -40,6 +58,15 @@
       "source": "Rocket Lab",
       "url": "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/",
       "subCategory": "企业并购"
+    },
+    {
+      "id": "industry-20261216-radiant-kaleidos-criticality",
+      "title": "Radiant 的 Kaleidos 微型反应堆在美国能源部试验设施达到临界",
+      "summary": "美国能源部称，Radiant 的 Kaleidos 微型反应堆在爱达荷国家实验室 DOME 设施以商业反应堆堆芯和完整燃料装载实现自持链式反应，成为该新微型反应堆试验台首个达到临界的设计，也是能源部授权下第六个达到临界的先进反应堆。后续连续 150 小时全功率无人值守运行仍是计划。",
+      "publishedAt": "2026-12-16",
+      "source": "美国能源部",
+      "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+      "subCategory": "核能产业"
     },
     {
       "id": "industry-20261216-micron-apple-memory-agreements",
